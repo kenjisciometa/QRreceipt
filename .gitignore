@@ -1,0 +1,21 @@
+# Firebase credentials
+flask/testapp/autopay-148e1-firebase-adminsdk-fbsvc-9d193bfc6c.json
+*.json
+!package.json
+!package-lock.json
+!tsconfig*.json
+
+# Environment files
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+env/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
