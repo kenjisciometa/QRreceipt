@@ -1,0 +1,17 @@
+http://127.0.0.1:9000/api/receipt?userId=ua7IjcLtxT4nKerNgWdx&orderId=KW5uFMyHrcMoCSsh8Uh2
+http://127.0.0.1:8000/api/receipt?userId=ua7IjcLtxT4nKerNgWdx&orderId=KW5uFMyHrcMoCSsh8Uh2
+
+#Install wkhtmltopdf on Mac or Raspberrypi
+#On Mac
+curl -L https://github.com/wkhtmltopdf/packaging/releases/download/0.12.6-2/wkhtmltox-0.12.6-2.macos-cocoa.pkg -O
+
+installer -pkg wkhtmltox-0.12.6-2.macos-cocoa.pkg -target ~
+
+#On Raspberrypi
+sudo apt-get update
+sudo apt-get install wkhtmltopdf
+sudo ln -s /usr/bin/wkhtmltopdf /usr/local/bin/wkhtmltopdf
+
+#Open port on Raspi
+sudo ufw allow 8000/tcp
+sudo ufw reload
